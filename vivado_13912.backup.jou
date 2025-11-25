@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2021.2 (64-bit)
+# SW Build 3367213 on Tue Oct 19 02:48:09 MDT 2021
+# IP Build 3369179 on Thu Oct 21 08:25:16 MDT 2021
+# Start of session at: Tue Nov 25 15:07:19 2025
+# Process ID: 13912
+# Current directory: C:/Users/S K SAH/Downloads/RC_RL_again.xpr/RC_RL
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent22356 C:\Users\S K SAH\Downloads\RC_RL_again.xpr\RC_RL\RC_RL.xpr
+# Log file: C:/Users/S K SAH/Downloads/RC_RL_again.xpr/RC_RL/vivado.log
+# Journal file: C:/Users/S K SAH/Downloads/RC_RL_again.xpr/RC_RL\vivado.jou
+# Running On: LAPTOP-4476BKFV, OS: Windows, CPU Frequency: 3294 MHz, CPU Physical cores: 12, Host memory: 7883 MB
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/S K SAH/Downloads/RC_RL_again.xpr/RC_RL/RC_RL.xpr}
